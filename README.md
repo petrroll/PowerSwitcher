@@ -1,3 +1,8 @@
+## Update 2026
+Due to variety of factors PowerSwitcher hasn't been properly touched in years and I don't think I'll come back to it. Thanks for using it :). I can't vouch for it completely as I didn't look at the code but fork at https://github.com/ChangemakerStudios/PowerSwitcher seems to be rather nice contination of the idea; just better :).
+
+More in: https://github.com/petrroll/PowerSwitcher/issues/45
+
 ### About:
 PowerPlanSwitcher is a simple app that allows you to quickly switch between power plan schemas from application tray. In addition to a manual schemas switching it also supports an automatic switch when AC adapter gets connected/disconnected. 
 
